@@ -1,0 +1,17 @@
+[package]
+name = "mceliece"
+version = "0.1.0"
+edition = "2021"
+description = "Binary generalized Goppa codes and a Classic McEliece KEM interface"
+
+[lib]
+name = "mceliece"
+crate-type = ["rlib", "cdylib"]
+
+[features]
+python = ["dep:pyo3"]
+
+[dependencies]
+classic-mceliece-rust = { version = "=3.1.0", features = ["mceliece348864"] }
+rand = "0.8.5"
+pyo3 = { version = "0.23.5", features = ["extension-module", "abi3-py39"], optional = true }
