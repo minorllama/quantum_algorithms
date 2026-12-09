@@ -1,6 +1,7 @@
-# Quantum algorithms and cryptography
+# Quantum algorithms
+![work in progress](https://raw.githubusercontent.com/minorllama/ml-notebooks/refs/heads/main/assets/wip.svg)
 
-Exploratory examples of quantum circuits, simulation, noise, and cryptography. The notebooks and scripts are independent experiments using different frameworks; the repository also contains a Rust implementation of generalized Goppa codes and a wrapper around a Classic McEliece key encapsulation mechanism (KEM). The examples run locally in simulators and do not require a quantum computer.
+Examples of quantum circuits, simulation, noise, and cryptography. The notebooks and scripts are independent experiments using different frameworks; the repository also contains a Rust implementation of generalized Goppa codes and a wrapper around a Classic McEliece key encapsulation mechanism (KEM). The examples run locally in simulators and do not require a quantum computer.
 
 ## Getting started
 
