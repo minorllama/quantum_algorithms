@@ -1,6 +1,6 @@
 # Quantum algorithms
 <p>
-<a href="#what-im-looking-for"><img src="https://img.shields.io/badge/status-work_in_progress-ea7233?style=flat&labelColor=555555" alt="Work in progress"></a>
+<a href="#wip"><img src="https://img.shields.io/badge/status-work_in_progress-ea7233?style=flat&labelColor=555555" alt="Work in progress"></a>
   
 ![work in progress](static/quantum_algorithms.svg)
 </p>
