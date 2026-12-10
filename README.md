@@ -1,9 +1,9 @@
 # Quantum algorithms
-![work in progress](https://raw.githubusercontent.com/minorllama/ml-notebooks/refs/heads/main/assets/wip.svg)
-
+<p>
+<a href="#what-im-looking-for"><img src="https://img.shields.io/badge/status-work_in_progress-ea7233?style=flat&labelColor=555555" alt="Work in progress"></a>
+  
 ![work in progress](static/quantum_algorithms.svg)
-
-
+</p>
 
 
 Examples of quantum circuits, simulation, noise, and cryptography. The notebooks and scripts are independent experiments using different frameworks; the repository also contains a Rust implementation of generalized Goppa codes and a wrapper around a Classic McEliece key encapsulation mechanism (KEM). The examples run locally in simulators and do not require a quantum computer.
@@ -83,8 +83,11 @@ python examples/demo.py
 The extension requires a compatible Python installation and development environment; shared-library names and loading steps differ by platform. The demo exercises code correction, KEM round-trip, rejection behavior and length checks. These examples are for exploration; they do not establish that this repository or its bindings are suitable for production cryptography.
 
 
-![work in progress](static/author.svg)
+
 
 <p>
-  <a href="#what-im-looking-for"><img src="https://img.shields.io/badge/open_to-full--time_roles_%26_contracts-E36209?style=for-the-badge&labelColor=161B22" alt="Open to full-time roles and contracts"></a>
+  
+  ![work in progress](static/author.svg)
+  
+  <a href="#what-im-looking-for"><img src="https://img.shields.io/badge/open_to-full--time_roles_%26_contracts-ea7233?style=flat&labelColor=555555" alt="Open to full-time roles and contracts"></a>
 </p>
