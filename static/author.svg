@@ -1,0 +1,181 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1280" height="76" viewBox="0 0 1280 76"
+     role="img" aria-label="~/minorllama $ / research mathematician &amp; software engineer / machine learning · scientific computing / quantum computing · mathematical physics / python · rust · c++ · gpu / genomics · epigenomics">
+<style>
+.line-0 {
+    opacity: 0;
+    animation: show-0 18s steps(1, end) infinite;
+}
+@keyframes show-0 {
+    0% { opacity: 0; }
+    0.000000% { opacity: 1; }
+    20.000000%, 100% { opacity: 0; }
+}
+.cursor-0 {
+    animation: type-0 18s linear infinite;
+}
+@keyframes type-0 {
+    0%, 0.000000% {
+        transform: translateX(0);
+        animation-timing-function: steps(42, end);
+    }
+    7.222222%, 15.555556% {
+        transform: translateX(657.300px);
+        animation-timing-function: steps(42, end);
+    }
+    18.333333%, 100% { transform: translateX(0); }
+}
+.line-1 {
+    opacity: 0;
+    animation: show-1 18s steps(1, end) infinite;
+}
+@keyframes show-1 {
+    0% { opacity: 0; }
+    20.000000% { opacity: 1; }
+    40.000000%, 100% { opacity: 0; }
+}
+.cursor-1 {
+    animation: type-1 18s linear infinite;
+}
+@keyframes type-1 {
+    0%, 20.000000% {
+        transform: translateX(0);
+        animation-timing-function: steps(39, end);
+    }
+    27.222222%, 35.555556% {
+        transform: translateX(610.350px);
+        animation-timing-function: steps(39, end);
+    }
+    38.333333%, 100% { transform: translateX(0); }
+}
+.line-2 {
+    opacity: 0;
+    animation: show-2 18s steps(1, end) infinite;
+}
+@keyframes show-2 {
+    0% { opacity: 0; }
+    40.000000% { opacity: 1; }
+    60.000000%, 100% { opacity: 0; }
+}
+.cursor-2 {
+    animation: type-2 18s linear infinite;
+}
+@keyframes type-2 {
+    0%, 40.000000% {
+        transform: translateX(0);
+        animation-timing-function: steps(40, end);
+    }
+    47.222222%, 55.555556% {
+        transform: translateX(626.000px);
+        animation-timing-function: steps(40, end);
+    }
+    58.333333%, 100% { transform: translateX(0); }
+}
+.line-3 {
+    opacity: 0;
+    animation: show-3 18s steps(1, end) infinite;
+}
+@keyframes show-3 {
+    0% { opacity: 0; }
+    60.000000% { opacity: 1; }
+    80.000000%, 100% { opacity: 0; }
+}
+.cursor-3 {
+    animation: type-3 18s linear infinite;
+}
+@keyframes type-3 {
+    0%, 60.000000% {
+        transform: translateX(0);
+        animation-timing-function: steps(25, end);
+    }
+    67.222222%, 75.555556% {
+        transform: translateX(391.250px);
+        animation-timing-function: steps(25, end);
+    }
+    78.333333%, 100% { transform: translateX(0); }
+}
+.line-4 {
+    opacity: 0;
+    animation: show-4 18s steps(1, end) infinite;
+}
+@keyframes show-4 {
+    0% { opacity: 0; }
+    80.000000% { opacity: 1; }
+    100.000000%, 100% { opacity: 0; }
+}
+.cursor-4 {
+    animation: type-4 18s linear infinite;
+}
+@keyframes type-4 {
+    0%, 80.000000% {
+        transform: translateX(0);
+        animation-timing-function: steps(22, end);
+    }
+    87.222222%, 95.555556% {
+        transform: translateX(344.300px);
+        animation-timing-function: steps(22, end);
+    }
+    98.333333%, 100% { transform: translateX(0); }
+}</style>
+<rect x=".5" y=".5" width="1279" height="75"
+      rx="14" fill="#0D1117" stroke="#30363D"/>
+<g font-family="ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace">
+    <text x="28" y="43" font-size="15" fill="#35B779">~/minorllama $</text>
+    
+<g class="line-0">
+    <text x="311.350" y="38" dominant-baseline="central"
+          font-size="25.997" fill="#FDE725"
+          textLength="657.300" lengthAdjust="spacingAndGlyphs"
+          xml:space="preserve">research mathematician &amp; software engineer</text>
+    <g class="cursor-0">
+        <rect x="311.350" y="10" width="661.300"
+              height="56" fill="#0D1117"/>
+        <rect x="312.350" y="23" width="3" height="30" fill="#FDE725"/>
+    </g>
+</g>
+<g class="line-1">
+    <text x="334.825" y="38" dominant-baseline="central"
+          font-size="25.997" fill="#E6EDF3"
+          textLength="610.350" lengthAdjust="spacingAndGlyphs"
+          xml:space="preserve">machine learning · scientific computing</text>
+    <g class="cursor-1">
+        <rect x="334.825" y="10" width="614.350"
+              height="56" fill="#0D1117"/>
+        <rect x="335.825" y="23" width="3" height="30" fill="#FDE725"/>
+    </g>
+</g>
+<g class="line-2">
+    <text x="327.000" y="38" dominant-baseline="central"
+          font-size="25.997" fill="#E6EDF3"
+          textLength="626.000" lengthAdjust="spacingAndGlyphs"
+          xml:space="preserve">quantum computing · mathematical physics</text>
+    <g class="cursor-2">
+        <rect x="327.000" y="10" width="630.000"
+              height="56" fill="#0D1117"/>
+        <rect x="328.000" y="23" width="3" height="30" fill="#FDE725"/>
+    </g>
+</g>
+<g class="line-3">
+    <text x="444.375" y="38" dominant-baseline="central"
+          font-size="25.997" fill="#E6EDF3"
+          textLength="391.250" lengthAdjust="spacingAndGlyphs"
+          xml:space="preserve">python · rust · c++ · gpu</text>
+    <g class="cursor-3">
+        <rect x="444.375" y="10" width="395.250"
+              height="56" fill="#0D1117"/>
+        <rect x="445.375" y="23" width="3" height="30" fill="#FDE725"/>
+    </g>
+</g>
+<g class="line-4">
+    <text x="467.850" y="38" dominant-baseline="central"
+          font-size="25.997" fill="#E6EDF3"
+          textLength="344.300" lengthAdjust="spacingAndGlyphs"
+          xml:space="preserve">genomics · epigenomics</text>
+    <g class="cursor-4">
+        <rect x="467.850" y="10" width="348.300"
+              height="56" fill="#0D1117"/>
+        <rect x="468.850" y="23" width="3" height="30" fill="#FDE725"/>
+    </g>
+</g>
+</g>
+</svg>

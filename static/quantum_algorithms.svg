@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1280" height="76" viewBox="0 0 1280 76"
+     role="img" aria-label="~/minorllama $ / quantum algorithms · open quantum systems · post quantum cryptography">
+<style>
+.line-0 {
+    opacity: 0;
+    animation: show-0 3.6s steps(1, end) infinite;
+}
+@keyframes show-0 {
+    0% { opacity: 0; }
+    0.000000% { opacity: 1; }
+    100.000000%, 100% { opacity: 0; }
+}
+.cursor-0 {
+    animation: type-0 3.6s linear infinite;
+}
+@keyframes type-0 {
+    0%, 0.000000% {
+        transform: translateX(0);
+        animation-timing-function: steps(69, end);
+    }
+    36.111111%, 77.777778% {
+        transform: translateX(1070.000px);
+        animation-timing-function: steps(69, end);
+    }
+    91.666667%, 100% { transform: translateX(0); }
+}</style>
+<rect x=".5" y=".5" width="1279" height="75"
+      rx="14" fill="#0D1117" stroke="#30363D"/>
+<g font-family="ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace">
+    <text x="28" y="43" font-size="15" fill="#35B779">~/minorllama $</text>
+    
+<g class="line-0">
+    <text x="178.000" y="38" dominant-baseline="central"
+          font-size="25.760" fill="#FDE725"
+          textLength="1070.000" lengthAdjust="spacingAndGlyphs"
+          xml:space="preserve">quantum algorithms · open quantum systems · post quantum cryptography</text>
+    <g class="cursor-0">
+        <rect x="178.000" y="10" width="1074.000"
+              height="56" fill="#0D1117"/>
+        <rect x="179.000" y="23" width="3" height="30" fill="#FDE725"/>
+    </g>
+</g>
+</g>
+</svg>

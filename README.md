@@ -23,11 +23,12 @@ python -m ipykernel install --user --name=quantum-algorithms --display-name="Qua
 
 ## Notebooks
 
-| Notebook | What it explores | Additional packages |
-| --- | --- | --- |
-| [Quantum Fourier transform and phase estimation](qft_qpe_qiskit.ipynb) | Introduces Qiskit qubit and bit-string conventions and constructs and checks a quantum Fourier transform. Despite the title, the current notebook does not yet implement phase estimation. | `qiskit` |
-| [Noisy teleportation](noisy_teleportation.ipynb) | Uses density matrices to simulate teleportation through a Bell pair with phase-flip or depolarizing noise, plotting the recovered-state fidelity. | `qutip`, `qutip-qip` |
-| [BB84 theory and simulation](qkd_bb84_theory_and_simulation.ipynb) | Simulates preparation, measurement, sifting, intercept–resend and channel noise, then illustrates error estimation, reconciliation and privacy amplification. | NumPy and Matplotlib |
+- [Quantum Fourier transform and phase estimation](qft_qpe_qiskit.ipynb): Introduces Qiskit qubit and bit-string conventions and constructs and checks a quantum Fourier transform. Despite the title, the current notebook does not yet implement phase estimation.
+  - Dependencies: `qiskit`
+- [Noisy teleportation](noisy_teleportation.ipynb): Uses density matrices to simulate teleportation through a Bell pair with phase-flip or depolarizing noise, plotting the recovered-state fidelity.
+  - Dependencies: `qutip`, `qutip-qip`
+- [BB84 theory and simulation](qkd_bb84_theory_and_simulation.ipynb): Simulates preparation, measurement, sifting, intercept–resend and channel noise, then illustrates error estimation, reconciliation and privacy amplification.
+  - Dependencies: NumPy and Matplotlib
 
 The BB84 notebook uses idealized assumptions and toy postprocessing to explain the concepts; it is not a complete, secure QKD implementation. In particular, real systems need authenticated classical communication, device models and a finite-key security analysis.
 
@@ -35,11 +36,12 @@ The BB84 notebook uses idealized assumptions and toy postprocessing to explain t
 
 Run these from the repository root after installing the indicated packages:
 
-| Script | What it does | Dependencies |
-| --- | --- | --- |
-| [gqsp_cudaq.py](gqsp_cudaq.py) | Synthesizes generalized quantum signal processing rotations for a polynomial and checks the ancilla-zero block against `P(U)` for single- and multi-qubit examples. Its FFT synthesis targets low-to-moderate degrees and strictly bounded polynomials; a complementary polynomial can also be supplied. The examples select CUDA-Q's `qpp-cpu` target. | `cudaq`, `numpy` |
-| [noisy_qaoa.py](noisy_qaoa.py) | Optimizes a small MaxCut QAOA circuit and compares ideal simulation with two equivalent two-qubit dephasing implementations: an Aer noise model and explicit channels. | `qiskit`, `qiskit-aer`, `numpy`, `scipy`, `networkx` |
-| [tensorflow_quantum_pqc_example.py](tensorflow_quantum_pqc_example.py) | Trains a one-qubit parametrized circuit to distinguish the states `|+⟩` and `|−⟩` using TensorFlow Quantum and parameter-shift gradients. | TensorFlow Quantum, TensorFlow, `tf-keras`, Cirq, SymPy |
+- [gqsp_cudaq.py](gqsp_cudaq.py): Synthesizes generalized quantum signal processing rotations for a polynomial and checks the ancilla-zero block against `P(U)` for single- and multi-qubit examples. Its FFT synthesis targets low-to-moderate degrees and strictly bounded polynomials; a complementary polynomial can also be supplied. The examples select CUDA-Q's `qpp-cpu` target.
+  - Dependencies: `cudaq`, `numpy`
+- [noisy_qaoa.py](noisy_qaoa.py): Optimizes a small MaxCut QAOA circuit and compares ideal simulation with two equivalent two-qubit dephasing implementations: an Aer noise model and explicit channels.
+  - Dependencies: `qiskit`, `qiskit-aer`, `numpy`, `scipy`, `networkx`
+- [tensorflow_quantum_pqc_example.py](tensorflow_quantum_pqc_example.py): Trains a one-qubit parametrized circuit to distinguish the states `|+⟩` and `|−⟩` using TensorFlow Quantum and parameter-shift gradients.
+  - Dependencies: TensorFlow Quantum, TensorFlow, `tf-keras`, Cirq, SymPy
 
 For example:
 
